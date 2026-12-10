@@ -75,7 +75,7 @@
 <summary><b>Production, Startup &amp; Client Engineering (Private Repositories)</b> — click to expand</summary>
 <br />
 
-- **Bztamy** *(Co-Founder &amp; Engineer — Fintech / Legal-Tech, 2026–Present)*
+- **Bztamy** *(Software Engineer — Fintech / Legal-Tech, 2026–Present)*
   - Architected a 7-domain PostgreSQL backend (Neon, Prisma) with JWT token rotation, SHA-256 session caps, Redis rate limiting, and Zod-validated REST APIs.
   - Built a Moroccan Darija **speech-to-transaction pipeline**: benchmarked 9 ASR models, quantized to **INT8 (15x speedup, 85% less memory)**, paired with grammar-constrained LLM extraction.
   - Engineered a **cross-lingual Arabic/French legal RAG system** indexing **12,679 government gazettes (1912–2026)** with multi-engine OCR (PaddleOCR, EasyOCR, VLM) and async indexing.
@@ -88,9 +88,3 @@
   - Built the React Native interface and integrated Whisper audio-to-text for a blockchain hackathon project.
 
 </details>
-
----
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mouad-suuu&bg_color=0D1117&color=94A3B8&line=06B6D4&point=10B981&area=true&area_color=10B981&hide_border=true&custom_title=Contribution%20Telemetry" alt="Contribution Telemetry" width="100%" />
-</div>
