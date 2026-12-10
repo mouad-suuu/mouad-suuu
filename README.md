@@ -1,91 +1,49 @@
-<h1 align="center">Hi 👋, I'm Mouad Mennioui</h1>
-<h3 align="center">A passionate Software Engineering Student from Morocco</h3>
+# Mouad Mennioui
 
-<p align="left"> <a href="https://github.com/mouad-suuu/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=mouad-suuu" alt="mouad-suuu" /></a> </p>
+**Software Engineer — AI Infrastructure, Systems & Full-Stack Web**  
+1337 Coding School (42 Network) · Co-Founder & Engineer at Bztamy · Morocco
 
-- 🔭 **Software engineering **
+I build **AI infrastructure** (RAG pipelines, ASR quantization, LLM tooling), **systems software** (C, C++, Rust, Go, Linux kernel tooling), and **production web & mobile applications** (TypeScript, Next.js, FastAPI, PostgreSQL).
 
-- 🌱 learning **new technologies, web frameworks and AI integration**
+---
 
+### Selected Open-Source & Engineering Projects
 
-- 📫 How to reach me **moad.menniui@gmail.com**
+| Project | Domain | Highlights |
+| :--- | :--- | :--- |
+| **[kernelMap](https://github.com/mouad-suuu/kernelMap)** | Systems · Full-Stack | C & Linux kernel struct explorer, SQLite/FTS5 knowledge base, and DWARF/BTF verifier with an interactive React Flow ERD (`1,049 / 1,049` Linux `7.4` DWARF structs verified, `447` syscalls indexed). |
+| **[vllm-codebase-rag](https://github.com/mouad-suuu/vllm-codebase-rag)** | AI Infrastructure | Modular Retrieval-Augmented Generation engine for the `vLLM` codebase using language-aware chunking, `bm25s` identifier decomposition, smart boundary expansion, local `Qwen3-0.6B` generation, and `Recall@k` evaluation. |
+| **[13SQL](https://github.com/Praxis-13/13SQL)** | Database Internals | Self-contained, serverless SQL database engine built from scratch in C/C++ with Praxis-13. Built the tagged-union AST, parser, query planner, schema catalog, and buffer-pool/pager integration. |
+| **[Sauron](https://github.com/Praxis-13/Sauron)** | Systems · Rust | Security, privacy, and daily workflow companion for Linux workstations built in Rust for 1337 Rabat. |
+| **[DiskSizer](https://github.com/mouad-suuu/DiskSizer)** | Systems · Go | Fast parallel terminal disk usage analyzer and interactive TUI with directory caching. |
+| **[42-reddit](https://github.com/mouad-suuu/42-reddit)** | Full-Stack Web | Community and peer-discovery platform for 42 Network students built with Next.js, TypeScript, 42 OAuth, and Redis caching. |
 
-- available to work on **<a href="https://www.upwork.com/freelancers/~019947450e545855c8">Upwork</a>**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/mouad-mennioui-040477264" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mouad-mennioui-040477264" height="30" width="40" /></a>
-</p>
+### Production & Startup Work *(Private Repositories)*
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
-  </a>
-  <a href="https://en.wikipedia.org/wiki/C_(programming_language)" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/sql/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sql/sql-original.svg" alt="sql" width="40" height="40"/>
-  </a>
-  <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" alt="flask" width="40" height="40"/>
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  </a>
-  <a href="https://nextjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/>
-  </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
-  </a>
-  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer">
-    <img src="https://vitejs.dev/logo.svg" alt="vite" width="40" height="40"/>
-  </a>
-  <a href="https://threejs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/threejs/threejs-original.svg" alt="threejs" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-  </a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://redis.io/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="40" height="40"/>
-  </a>
-  <a href="https://www.aws.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="aws" width="40" height="40"/>
-  </a>
-  <a href="https://cloud.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/>
-  </a>
-  <a href="https://azure.microsoft.com/en-us/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/>
-  </a>
-</p>
+- **Bztamy** *(Co-Founder & Engineer — Fintech / Legal-Tech)*:
+  - Architected a 7-domain PostgreSQL backend (Neon, Prisma) with JWT token rotation, Redis rate limiting, and Zod-validated REST APIs.
+  - Built a Moroccan Darija **speech-to-transaction pipeline**: benchmarked 9 ASR models, quantized to **INT8 (15× speedup, 85% less memory)**, paired with grammar-constrained LLM extraction.
+  - Engineered a **cross-lingual Arabic/French legal RAG system** across **12,679 government gazettes (1912–2026)** using multi-engine OCR (PaddleOCR, EasyOCR, VLM) and async indexing.
+- **FeverTokens** *(Full-Stack Developer Intern — Paris, Remote)*:
+  - Shipped Next.js 14 features and integrated sub-50ms search via MeiliSearch across MongoDB, DynamoDB, and Prisma backends.
+- **Independent Shipping**:
+  - **Rezaly:** 2-app React Native salon booking & POS ecosystem solo-shipped to the App Store and Google Play.
+  - **AFood:** 4-app food delivery ecosystem with live order sync and Sunmi thermal printer SDK integration.
+  - **NEAR Protocol Track Winner (3rd Place — $5,000):** Devpost Hackathon project integrating Whisper audio-to-text in React Native.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=mouad-suuu&show_icons=true&locale=en&layout=compact" alt="mouad-suuu" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=mouad-suuu&show_icons=true&locale=en" alt="mouad-suuu" /></p>
+### Core Technical Stack
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mouad-suuu&" alt="mouad-suuu" /></p>
+- **AI Infrastructure & ML:** PyTorch, RAG Pipelines (`bm25s`, `pgvector`, OCR/VLM), ASR Quantization (INT8), RL (PPO), Imitation Learning, FastAPI
+- **Systems & Databases:** C, C++, Rust, Go, Linux (`libclang`, DWARF/BTF), SQL Internals, PostgreSQL, Redis, SQLite, Docker, CI/CD
+- **Web & Mobile:** TypeScript, Next.js, React, Prisma, Tailwind CSS, React Native, Expo
+
+---
+
+### Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mouad%20Mennioui-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mouad-mennioui-040477264/)
+[![Email](https://img.shields.io/badge/Email-moad.menniui%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:moad.menniui@gmail.com)
