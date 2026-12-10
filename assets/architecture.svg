@@ -1,0 +1,37 @@
+<svg width="880" height="196" viewBox="0 0 880 196" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Card 1: AI Infrastructure -->
+  <rect x="1" y="1" width="282" height="194" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="1" y="1" width="282" height="3" rx="1.5" fill="#10B981"/>
+  <text x="20" y="30" fill="#10B981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">01 // AI INFRASTRUCTURE</text>
+  <text x="20" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Retrieval, Quantization &amp; RL</text>
+  <text x="20" y="80" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Local &amp; cross-lingual RAG engines</text>
+  <text x="20" y="100" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• INT8 ASR quantization &amp; OCR/VLM</text>
+  <text x="20" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Recurrent CNN+GRU BPTT-PPO</text>
+  <line x1="20" y1="142" x2="262" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="20" y="164" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PyTorch · BM25S · pgvector</text>
+  <text x="20" y="180" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">FastAPI · Qwen · PaddleOCR</text>
+
+  <!-- Card 2: Systems & Internals -->
+  <rect x="299" y="1" width="282" height="194" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="299" y="1" width="282" height="3" rx="1.5" fill="#06B6D4"/>
+  <text x="318" y="30" fill="#06B6D4" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">02 // SYSTEMS &amp; KERNELS</text>
+  <text x="318" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">DB Engines, Clang &amp; Linux</text>
+  <text x="318" y="80" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Linux struct &amp; DWARF/BTF verifier</text>
+  <text x="318" y="100" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Serverless SQL engine from scratch</text>
+  <text x="318" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Rust &amp; Go native Linux tooling</text>
+  <line x1="318" y1="142" x2="560" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="318" y="164" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">C · C++ · Rust · Go · Linux</text>
+  <text x="318" y="180" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">libclang · DWARF · SQLite · Docker</text>
+
+  <!-- Card 3: Full-Stack Web & Mobile -->
+  <rect x="597" y="1" width="282" height="194" rx="12" fill="#0D1117" stroke="#1E293B" stroke-width="1.2"/>
+  <rect x="597" y="1" width="282" height="3" rx="1.5" fill="#6366F1"/>
+  <text x="616" y="30" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1">03 // FULL-STACK &amp; SHIPPED</text>
+  <text x="616" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" font-weight="600">Production Web &amp; Mobile</text>
+  <text x="616" y="80" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• 7-domain fintech APIs &amp; Redis auth</text>
+  <text x="616" y="100" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Zero-knowledge RSA/AES vaults</text>
+  <text x="616" y="120" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12">• Solo-shipped App Store &amp; Play apps</text>
+  <line x1="616" y1="142" x2="858" y2="142" stroke="#1E293B" stroke-width="1"/>
+  <text x="616" y="164" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">TypeScript · Next.js · React</text>
+  <text x="616" y="180" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">PostgreSQL · Prisma · Redis · RN</text>
+</svg>
